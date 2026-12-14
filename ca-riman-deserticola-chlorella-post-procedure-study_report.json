@@ -863,5 +863,9 @@
       ],
       "conclusion": "Cette étude confirme que les formulations Déserticole™ et Fermentation de Chlorella de RIMAN Skincare possèdent de forts mérites techniques, notamment en ce qui concerne la vitesse d'absorption et la sécurité permise par le microfluidiseur pour les soins post-procédure. Cependant, le SNP négatif et la satisfaction moindre parmi les démographies à revenus moyens et non cliniques révèlent une déconnexion critique entre la sophistication technologique et l'accessibilité consommateur. Pour réussir sur le marché canadien, RIMAN doit combler ce fossé en améliorant la sensibilisation éducative, en ciblant spécifiquement les préoccupations concernant les réactions allergiques et l'interférence avec la guérison. Tirer parti de la forte approbation des praticiens B2B et des consommateurs aisés peut servir d'ancre de crédibilité, tandis que les messages personnalisés pour différents types MBTI et niveaux de revenus aideront à atténuer le sentiment des détracteurs. En fin de compte, l'intégration de données cliniques vérifiées avec une conformité réglementaire transparente offre une voie pour transformer la satisfaction passive en plaidoyer actif."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
