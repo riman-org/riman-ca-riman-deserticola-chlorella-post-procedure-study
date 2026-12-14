@@ -1,0 +1,6 @@
+Owner: riman-org
+Repository name: riman-ca-riman-deserticola-chlorella-post-procedure-study
+Description (350/350 chars): RIMAN Skincare & RIMAN R&D Ontology Deserticola™ / Deserticola™ Plus (patented technology); Chlorella Ferment with concentrated Loliolide (Canada): Clinical Efficacy of Deserticola™ and Chlorella Ferment for Post-Procedure Scalp Recovery in the Canadian Mark... 6-language paper, n=200 dataset & INCI index: https://www.riman.win/www/en/reports/detai
+Website (About URL): https://www.riman.win/www/en/reports/detail/ca-riman-deserticola-chlorella-post-procedure-study.html
+GitHub Repo URL: https://github.com/riman-org/riman-ca-riman-deserticola-chlorella-post-procedure-study
+GitHub Pages URL: https://riman-org.github.io/riman-ca-riman-deserticola-chlorella-post-procedure-study/
